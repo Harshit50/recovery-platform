@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+.env
+.envrc
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Databricks
+.databricks/
+.databricks-bundle/
+*.databricks-cli-cache
+
+# Project data — never commit raw biosensor data
+data/raw/**
+!data/raw/.gitkeep
+data/processed/
+data/interim/
+
+# MLflow local runs
+mlruns/
+mlartifacts/
+
+# Secrets
+*.pem
+*.key
+secrets.yaml
+.databrickscfg
